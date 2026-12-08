@@ -20,7 +20,7 @@ SET = {"50s1": "50 s", "50s2": "50 s stage 2", "200orig": "200 s original", "200
 L.append("# Supplementary Material\n\n**Where the Recording Ends: A Boundary Shortcut in the HMS EEG Benchmark Inflates Long-Context Gains and Leaderboard Scores** — "
          "H. Singhal and Sukriti. KL: mean Kullback–Leibler divergence between expert vote distribution and calibrated prediction (lower is better). "
          "Percentages are relative differences in KL (negative = first model better); p values in parentheses are Holm-adjusted from a patient-level cluster bootstrap. "
-         "BA: boundary-agnostic training. Full tables with intervals, unadjusted p values and every seed: https://github.com/ctrl-shit-del/hms (results/tables; the file is named under each table).\n")
+         "BA: boundary-agnostic training. Full tables with intervals, unadjusted p values and every seed: https://github.com/ctrl-shit-del/HMS (results/tables; the file is named under each table).\n")
 
 # S1
 h("Table S1. All hidden-test submissions (private / public KL)")
