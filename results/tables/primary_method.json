@@ -1,10 +1,30 @@
 {
  "primary": "ge10/all",
  "mean_proxy_kl": {
-  "none": 0.45832,
-  "ge10/all": 0.41891,
-  "ge10/noctx": 0.46358,
-  "ge10/self": 0.42659,
-  "em": 1.50105
+  "none": 0.45708,
+  "ge10/all": 0.4179,
+  "ge10/noctx": 0.46235,
+  "ge10/self": 0.4254,
+  "em": 1.51662
+ },
+ "sensitivity_mean_proxy_kl": {
+  "none": 0.45708,
+  "ge10/all": 0.4179,
+  "ge10/noctx": 0.46235,
+  "ge10/self": 0.4254,
+  "em": 1.51662,
+  "em/dir0.1": 0.48785,
+  "em/dir1": 0.45164,
+  "bcts+em": 1.44674
+ },
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "pyarrow": "23.0.1",
+  "matplotlib": "3.10.0",
+  "torch": "2.11.0+cpu"
  }
 }

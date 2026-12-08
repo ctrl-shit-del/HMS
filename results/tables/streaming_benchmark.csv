@@ -1,0 +1,10 @@
+model,hours,ms_per_token,state_kb
+GRU (causal recurrence),0.25,1.09,1.0
+GRU (causal recurrence),72,1.09,1.0
+Mamba (causal),0.25,3.34,280
+Mamba (causal),72,3.34,280
+Transformer (full KV cache),0.25,2.25,7200
+Transformer (full KV cache),1,3.89,28800
+Transformer (full KV cache),6,20.33,172800
+Transformer (full KV cache),24,80.50,691200
+Transformer (full KV cache),72,240.94,2073600
